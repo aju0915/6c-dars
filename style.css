@@ -1,0 +1,59 @@
+* {margin: 0;
+padding: 0;
+box-sizing: 0;}
+a{text-decoration: none;}
+.container{width: 1280px; margin-left: auto ; margin-right: auto;
+}
+.home{display: inline-block; 
+    margin-left: 821px;
+}
+.home li{display: inline-block;
+
+margin-left: 24px;}
+.header{background-color: #232536;
+padding-top: 25px;
+padding-bottom: 25px;}
+.home li a{color: white;}
+.logo {color: white;
+font-size: 25px;
+font-weight: bold;}
+#hero{background-color: #232536;padding-top: 128px;
+padding-bottom: 192px;}
+.startup {color: white;
+font-size: 16px;
+text-transform: uppercase;
+}
+.step {color: white;
+    font-size: 56px;
+    margin-top: 24px;
+}
+.may { color: white;
+margin-top: 24px;
+}
+.duis {color: white;
+margin-top: 24px;}
+.btn {width: 204px;
+height: 56px;background-color: #FFD050;
+margin-top: 48px;}
+#blog {padding-top: 94px;
+padding-bottom: 66px;}
+.blogsss{margin-top: 64px;
+    display: inline-block;
+margin-right: 10px;}
+.lol{display: inline-block; 
+width: 296px; height: 221px; padding-top: 71px;
+padding-bottom: 73px; background-color: yellow;
+margin-left: 20px;text-align: center;
+}
+.fintown
+{padding-left: 40px;
+padding-bottom: 60px;
+margin-top: 60px; display: inline-block;
+color: azure;}
+.ull{display: inline-block;}
+footer ul li a img{width: 20px;}
+footer ul li{display: inline-block;}
+footer ul{display: inline-block; margin-left: 821px;}
+footer{background-color: #232536; padding-top: 30px; padding-bottom: 30px;
+margin-top: 30px;margin-bottom: 30px;}
+section div p{padding-top: 30px;}

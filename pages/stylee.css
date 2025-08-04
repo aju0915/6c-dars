@@ -1,0 +1,53 @@
+* {margin: 0;
+padding: 0;
+box-sizing: 0;}
+a{text-decoration: none;}
+.container{width: 1280px; margin-left: auto ; margin-right: auto;
+}
+.home{display: inline-block; 
+    margin-left: 821px;
+}
+.home li{display: inline-block;
+
+margin-left: 24px;}
+.header{background-color: #232536;
+padding-top: 25px;
+padding-bottom: 25px;}
+.home li a{color: white;}
+.logo {color: white;
+font-size: 25px;
+font-weight: bold;}
+#hero {margin-top: 30px; background-color: #F4F0F8; width: 1280px;  height: 441px; margin-left: 50px; display: inline-block; }
+.our{margin-top: 30px; padding-left: 86px; padding-top: 86px; }
+.valuable{margin-top: 30px; margin-left: 86px; }
+.lorem{margin-top: 30px; margin-left: 86px; }
+.hh{display:inline-block}
+#heroo{padding-top: 40px;
+margin-left: 100px;}
+.of{padding-top: 24px;}
+.sit{padding-top: 20px;}
+.elit{padding-top: 20px;}
+.aaa{display: inline-block;
+}
+.png{width: 624px; height: 480px;
+    margin-left: 100px; 
+   
+}
+.aju{width: 624px;height: 480px; display: inline-block;}
+.lkkl { padding-left: 48px; 
+padding-top: 50px; display: inline-block;}
+.dis{ display: inline-block; margin-bottom: 90px;}
+.ssd{display: inline-block;}
+.amet{ padding-bottom: 200px; padding-left: 30px;}
+.ipsum{margin: 30px;}
+footer ul li a img{width: 20px;}
+footer ul li{display: inline-block;}
+footer ul{display: inline-block; margin-left: 821px;}
+footer{background-color: #232536; padding-top: 30px; padding-bottom: 30px;
+margin-top: 120px;margin-bottom: 30px;}
+section div p{padding-top: 30px;}
+.fintown
+{padding-left: 40px;
+padding-bottom: 60px;
+margin-top: 60px; display: inline-block;
+color: azure;}
